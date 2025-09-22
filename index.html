@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cortador de Jamón - Eventos</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Onest:wght@100..900&display=swap" rel="stylesheet">
+  </head>
+  <body class="font-serif">
+    <!-- Header / Hero -->
+    <header
+      class="relative h-screen bg-cover bg-center [clip-path:polygon(0_0,100%_0,100%_90%,0_100%)]"
+      style="background-image: url('src/assets/imgs/platohero.png')"
+    >
+      <div
+        class="absolute inset-0 z-0 bg-linear-45 from-amber-950/80 via-amber-950/50 to-amber-950/10"
+      ></div>
+      <!-- NAV -->
+      <nav class="absolute top-0 left-0 w-full z-20">
+        <ul
+          class="flex justify-center gap-10 py-6s text-fluid-lg font-semibold text-amber-100"
+        >
+          <li>
+            <a href="#services" class="hover:text-amber-400 transition"
+              >Servicios</a
+            >
+          </li>
+          <li>
+            <a href="#about" class="hover:text-amber-400 transition"
+              >Sobre mí</a
+            >
+          </li>
+          <li>
+            <a href="#gallery" class="hover:text-amber-400 transition"
+              >Galería</a
+            >
+          </li>
+          <li>
+            <a href="#contacto" class="hover:text-amber-400 transition"
+              >Contacto</a
+            >
+          </li>
+        </ul>
+      </nav>
+      <div
+        class="relative z-10 flex flex-col items-center justify-center h-full text-center px-4"
+      >
+        <img
+          src="src/assets/imgs/logo.png"
+          alt="Cortadora de jamón profesional"
+          class="mb-6 w-[80vw] max-w-[1000px] h-auto drop-shadow-lg"
+        />
+        <p class="text-xl md:text-2xl mb-8 text-amber-100">
+          Experiencia gourmet para bodas y fiestas privadas
+        </p>
+        <a
+          href="#contacto"
+          class="my-12 py-4 px-10 rounded-xl bg-amber-500 text-stone-950 text-xl font-bold shadow-lg transition hover:bg-stone-950 hover:scale-105
+         text-fluid-base"
+          >Reserva tu fecha</a
+        >
+      </div>
+    </header>
+    <main>
+      <article
+        id="services"
+        class="px-4 py-16 md:px-6 lg:px-8 lg:py-24 mt-7 bg-white/[0.03]"
+      >
+        <!-- Encabezado -->
+        <header class="mb-16 text-center">
+          <h2 class="text-4xl md:text-6xl lg:text-8xl font-bold text-amber-500 tracking-wide">
+            Servicios
+          </h2>
+          <p class="text-amber-950 mt-4 text-lg">
+            Experiencia única en cada evento
+          </p>
+        </header>
+
+        <!-- Grid de servicios -->
+        <section
+          class="grid gap-10 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3"
+        >
+          <!-- Card -->
+          <div
+            class="group relative bg-amber-950 rounded-2xl shadow-lg hover:shadow-amber-500/30 transition transform hover:-translate-y-2 hover:scale-105"
+          >
+            <div
+              class="absolute inset-0 rounded-2xl p-8 bg-linear-135 from-amber-500/10 to-transparent opacity-0 group-hover:opacity-100 transition"
+            >
+            </div>
+            <div class="relative z-10 flex flex-col items-center text-center">
+              <img
+            src="dist/imgs/boda.jpg"
+            alt="Bodas"
+            class="w-full h-48 object-cover rounded-t-2xl"
+          />
+              
+              <h3 class="mb-4 text-2xl font-semibold text-amber-400">Bodas</h3>
+              <p class="text-gray-200 m-6 text-lg text-justified leading-relaxed">
+                Eleva tu celebración con un cortador de jamón profesional que
+                hará de tu boda un evento inolvidable.
+              </p>
+             
+            </div>
+          </div>
+
+          <!-- Card -->
+          <div
+            class="group relative bg-amber-950 rounded-2xl p-2 shadow-lg hover:shadow-amber-500/30 transition transform hover:-translate-y-2 hover:scale-105"
+          >
+            <div
+              class="absolute inset-0 rounded-2xl bg-linear-135 from-amber-500/10 to-transparent opacity-0 group-hover:opacity-100 transition"
+            ></div>
+            <div class="relative z-10 flex flex-col items-center text-center">
+              <img
+            src="dist/imgs/fiesta.jpg"
+            alt="Fiestas privadas"
+            class="mb-4 w-16 h-16 rounded-lg"
+          />
+              <h3 class="text-2xl font-semibold text-amber-400 m-4">
+                Fiestas privadas
+              </h3>
+              <p class="m-8 text-gray-200 text-lg leading-relaxed">
+                Disfruta de una experiencia gourmet en reuniones familiares o
+                con amigos, con el mejor jamón ibérico.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card -->
+          <div
+            class="group relative bg-amber-950 rounded-2xl p-8 shadow-lg hover:shadow-amber-500/30 transition transform hover:-translate-y-2 hover:scale-105"
+          >
+            <div
+              class="absolute inset-0 rounded-2xl bg-linear-135 from-amber-500/10 to-transparent opacity-0 group-hover:opacity-100 transition"
+            ></div>
+            <div class="relative z-10 flex flex-col items-center text-center">
+              <img
+            src="dist/imgs/evento.jpg"
+            alt="Eventos corporativos"
+            class="mb-4 w-16 h-16 rounded-lg"
+          />
+              <h3 class="text-2xl font-semibold text-amber-400 mb-4">
+                Eventos corporativos
+              </h3>
+              <p class="text-gray-200 text-lg leading-relaxed">
+                Impresiona a tus clientes y empleados con un servicio exclusivo
+                y elegante en cualquier ocasión profesional.
+              </p>
+            </div>
+          </div>
+        </section>
+      </article>
+      <article id="about-me">
+        <header>
+          <h2 class="text-3xl font-bold text-amber-500">Sobre mí</h2>
+        </header>
+
+        <section class="md:grid md:grid-cols-2 md:gap-8 items-center">
+          <!-- Imagen -->
+          <img
+            src="./src/assets/images/chef.jpg"
+            alt="Cortador de jamón en evento"
+            class="rounded-lg shadow-lg"
+          />
+
+          <!-- Texto -->
+          <div class="mt-6 md:mt-0">
+            <p class="text-lg leading-relaxed text-gray-200">
+              Soy un cortador profesional de jamón ibérico con años de
+              experiencia en eventos exclusivos y celebraciones privadas. Mi
+              misión es llevar el arte del corte a tu mesa.
+            </p>
+            <button
+              class="mt-4 bg-red-600 hover:bg-red-700 text-white font-semibold py-2 px-6 rounded-lg shadow"
+            >
+              Reserva tu evento
+            </button>
+          </div>
+        </section>
+      </article>
+      <article id="gallery" class="mt-16">
+        <header class="text-center mb-10">
+          <h2 class="text-3xl font-bold text-amber-500">Galería</h2>
+          <p class="text-gray-300 mt-2">Algunos momentos especiales</p>
+        </header>
+
+        <section class="grid gap-4 sm:grid-cols-2 md:grid-cols-3">
+          <img
+            src="./src/assets/images/jamon-evento1.jpg"
+            alt="Evento con corte de jamón"
+            class="rounded-lg shadow-lg hover:scale-105 transition"
+          />
+          <img
+            src="./src/assets/images/jamon-evento2.jpg"
+            alt="Presentación de jamón ibérico"
+            class="rounded-lg shadow-lg hover:scale-105 transition"
+          />
+          <img
+            src="./src/assets/images/jamon-evento3.jpg"
+            alt="Detalle del corte de jamón"
+            class="rounded-lg shadow-lg hover:scale-105 transition"
+          />
+          <img
+            src="./src/assets/images/jamon-evento4.jpg"
+            alt="Corte en boda elegante"
+            class="rounded-lg shadow-lg hover:scale-105 transition"
+          />
+          <img
+            src="./src/assets/images/jamon-evento5.jpg"
+            alt="Evento corporativo con jamón"
+            class="rounded-lg shadow-lg hover:scale-105 transition"
+          />
+          <img
+            src="./src/assets/images/jamon-evento6.jpg"
+            alt="Chef cortando jamón ibérico"
+            class="rounded-lg shadow-lg hover:scale-105 transition"
+          />
+        </section>
+      </article>
+      <article id="contact" class="mt-16">
+        <header class="text-center mb-10">
+          <h2 class="text-3xl font-bold text-amber-500">Contacto</h2>
+          <p class="text-gray-300 mt-2">
+            Reserva tu evento o solicita información
+          </p>
+        </header>
+
+        <section
+          class="max-w-2xl mx-auto bg-neutral-800 p-8 rounded-xl shadow-lg"
+        >
+          <form class="space-y-4">
+            <div>
+              <label for="name" class="block text-gray-300 mb-1">Nombre</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                required
+                class="w-full px-4 py-2 rounded-lg bg-neutral-900 border border-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
+              />
+            </div>
+            <div>
+              <label for="email" class="block text-gray-300 mb-1">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                class="w-full px-4 py-2 rounded-lg bg-neutral-900 border border-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
+              />
+            </div>
+            <div>
+              <label for="message" class="block text-gray-300 mb-1"
+                >Mensaje</label
+              >
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                required
+                class="w-full px-4 py-2 rounded-lg bg-neutral-900 border border-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
+              ></textarea>
+            </div>
+            <button
+              type="submit"
+              class="bg-red-600 hover:bg-red-700 text-white font-semibold py-2 px-6 rounded-lg shadow transition"
+            >
+              Enviar mensaje
+            </button>
+          </form>
+        </section>
+      </article>
+    </main>
+
+    <!-- <script src="./script.js"></script> -->
+  </body>
+</html>

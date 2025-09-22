@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+    --font-sans: 'Onest', sans-serif;
+    --font-serif: 'Onest', serif;
+}
